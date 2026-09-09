@@ -2,7 +2,7 @@
 ### Data Analyst | Business Analytics Enthusiast | SQL • Python • Power BI • Excel • Streamlit
 **I’m passionate about data-driven problem solving — especially using SQL, Python, and visualization tools to turn messy datasets into structured insights that influence business outcomes, performance tracking, and forecasting.**
 
-📍 Bankura, West Bengal, India  
+📍 Kolkata, West Bengal, India  
 📧 subhadip.pal2k@gmail.com  
 🔗 [LinkedIn](https://linkedin.com/in/subhadippal7bb91a2131605)  
 💻 [GitHub](https://github.com/SubhadipPal16052000)
